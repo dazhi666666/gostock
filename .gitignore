@@ -108,6 +108,7 @@ dist
 .idea/
 /data/
 /build/*.exe
+market-api.exe
 /build/bin/*
 frontend/package.json.md5
 /build/us.json
